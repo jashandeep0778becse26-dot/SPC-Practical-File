@@ -1,50 +1,34 @@
-//design a calculator using functions
+//bubble sort
 #include <stdio.h>
-void calc(int x, int y, char c)
-{
-    float result;
-    switch (c)
-    {
-        case '+':
-        printf("The addition of two numbers = %d", x+y);
-        break;
-        case '-':
-        printf("The Difference of two numbers = %d", x-y);
-        break;
-        case '*':
-        printf("The Multiplication of two numbers = %d", x*y);
-        break;
-        case '/':
-        {
-            if(y==0)
-            {
-                printf("Invalid input");
-            }
-            else
-            {
-                result=(float)x/(float)y;
-                printf("The division of two numbers = %.2f", result);
-            }
-        }
-        break;
-        case '%':
-        printf("The Modulous of two numbers = %d", x % y);
-        break;
-        default:
-        printf("Invalid Input");
-        break;
-    }
-}
 int main()
 {
-    int n1, n2;
-    char c;
-    printf("Enter the first number : ");
-    scanf("%d", &n1);
-    printf("Enter the second number : ");
-    scanf("%d", &n2);
-    printf("Enter your operation \nChoose + For addition\nChoose - for subtraction\nChoose * for multiplication\n Choose %% for modulous\nEnter your operation : ");
-    scanf(" %c", &c);
-    calc(n1, n2, c);
+    int arr[5] = {17, 8, 9, 10, 1};
+    int i, b, c, a, size;
+    size=5;
+    for (c = 0; c <size-1; c++)
+    {
+        for (i = 0; i < size - 1 - c; i++)
+        {
+            if (arr[i] < arr[i + 1])
+            {
+                a = arr[i];
+                arr[i] = arr[i + 1];
+                arr[i + 1] = a;
+            }
+        }
+        printf("\narray after sorting  %d time : ", c + 1);
+        for (b = 0; b < 5; b++)
+        {
+            printf("%d ", arr[b]);
+        }
+    }
+
+    printf("\nSorted array = ");
+    for (i = 0; i < 5; i++)
+    {
+        printf("%d ", arr[i]);
+    }
+    printf("\n");
+
     return 0;
 }

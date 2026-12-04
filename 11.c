@@ -1,94 +1,38 @@
-
+//Student mark analyzer
 #include <stdio.h>
-
-int add(int x, int y)
-{
-    return x + y;
-}
-
-int sub(int x, int y)
-{
-    return x - y;
-}
-
-int mult(int x, int y)
-{
-    return x * y;
-}
-
-int mod(int x, int y)
-{
-    return x % y;
-}
-
-float divide(int x, int y)
-{
-    return (float)x / y;
-}
-
 int main()
 {
-    int n1, n2, result;
-    float ans;
-    char c;
-
-    printf("Enter the first number: ");
-    scanf("%d", &n1);
-
-    printf("Enter the second number: ");
-    scanf("%d", &n2);
-
-    printf("\nChoose your operation:\n");
-    printf("+ for Addition\n");
-    printf("- for Subtraction\n");
-    printf("* for Multiplication\n");
-    printf("/ for Division\n");
-    printf("%% for Modulus\n");
-
-    printf("\nEnter your operation: ");
-    scanf(" %c", &c);
-
-    switch(c)
+    int n, i, avg, tt, sum, a, c;
+    sum=0;
+    printf("Enter the number fo students : ");
+    scanf("%d", &n);
+    int arr[n];
+    for(i=0; i<n; i++)
     {
-        case '+':
-            result = add(n1, n2);
-            printf("Addition = %d", result);
-            break;
-
-        case '-':
-            result = sub(n1, n2);
-            printf("Subtraction = %d", result);
-            break;
-
-        case '*':
-            result = mult(n1, n2);
-            printf("Multiplication = %d", result);
-            break;
-
-        case '/':
-            if(n2 == 0)
-                printf("Invalid Input");
-            else
-            {
-                ans = divide(n1, n2);
-                printf("Division = %.2f", ans);
-            }
-            break;
-
-        case '%':
-            if(n2 == 0)
-                printf("Invalid Input");
-            else
-            {
-                result = mod(n1, n2);
-                printf("Modulus = %d", result);
-            }
-            break;
-
-        default:
-            printf("Invalid Operation");
-            break;
+        scanf("%d", &arr[i]);
+    }
+    for(i=0; i<n; i++)
+    {
+        sum=sum+arr[i];
     }
 
+    avg=sum/n;
+    
+    for (c = 0; c <n-1; c++)
+    {
+        for (i = 0; i < n - 1 - c; i++)
+        {
+            if (arr[i] > arr[i + 1])
+            {
+                a = arr[i];
+                arr[i] = arr[i + 1];
+                arr[i + 1] = a;
+            }
+        }
+    }
+    printf("Total marks = %d\n", sum);
+    printf("Average marks = %d\n", avg);
+    printf("lowest marks = %d\n", arr[0]);
+    printf("Highest marks = %d\n", arr[n-1]);
     return 0;
 }

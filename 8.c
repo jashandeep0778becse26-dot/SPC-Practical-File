@@ -1,39 +1,26 @@
-//Write a function to print the days of a week Number as input and print correspoding weekday as output
+//Write a program to find the number of even and odd elements in an array
 #include <stdio.h>
-void week(int x)
-{
-    switch (x)
-    {
-        case 1:
-        printf("Monday");
-        break;
-        case 2:
-        printf("Tuesday");
-        break;
-        case 3:
-        printf("Wednesday");
-        break;
-        case 4:
-        printf("Thursday");
-        break;
-        case 5:
-        printf("Friday");
-        break;
-        case 6:
-        printf("Saturday");
-        break;
-        case 7:
-        printf("Sunday");
-        break;
-        default:
-        printf("Invalid!! Input");
-    }
-}
 int main()
 {
-    int day;
-    printf("Enter the day number : ");
-    scanf("%d", &day);
-    week(day);
+    int arr[5];
+    int i, even, odd;
+    even=0;
+    odd=0;
+    for(i=0; i<5; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
+    for(i=0; i<5; i++)
+    {
+        if(arr[i]%2 == 0)
+        {
+            even++;
+        }
+        else
+        {
+            odd++;
+        }
+    }
+    printf("Number of even numbers = %d\nNumber of odd numbers = %d", even, odd);
     return 0;
 }

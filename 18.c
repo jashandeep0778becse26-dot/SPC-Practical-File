@@ -1,14 +1,23 @@
 #include <stdio.h>
 int main()
 {
-    int i;
-    for(i=0; i<5; i++)
+    int arr[10][20];
+    int i, j;
+    for(i=0; i<2; i++)
     {
-        if(i==3)
+        for(j=0; j<2; j++)
         {
-            continue;
+            scanf("%d", &arr[i][j]);
         }
-        printf("%d\n", i);
+    }
+    printf("ARRAY : \n");
+    for(i=0; i<2; i++)
+    {
+        for(j=0; j<2; j++)
+        {
+            printf("%d ", arr[i][j]);
+        }
+        printf("\n");
     }
     return 0;
 }

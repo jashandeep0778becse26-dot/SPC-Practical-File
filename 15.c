@@ -1,16 +1,29 @@
+//selection sort
 #include <stdio.h>
-int main()
+int main() 
 {
-    int i, n, a;
-    n=0;
-    a=-1;
-    printf("The odd numbers are : ");
-    for(i=1; i<=10; i=i+1)
+    int arr[5] = {64, 25, 12, 22, 11};
+    int size, j, temporary, small, i;
+    size=5;
+    for ( i = 0; i < size - 1; i++) 
     {
-        a=a+2;
-        printf("%d ", a);
-        n=n+a;
+        small = i;
+        for (j=i + 1; j < size; j++) 
+        {
+            if (arr[j] < arr[small])
+            {
+                small = j;
+            }
+        }
+
+        temporary = arr[i];
+        arr[i] = arr[small];
+        arr[small] = temporary;
     }
-    printf("\n The sum of all odd numbers = %d", n);
+
+    for (i = 0; i < size; i++)
+    {
+        printf("%d ", arr[i]);
+    }
     return 0;
 }

@@ -1,31 +1,28 @@
 #include <stdio.h>
-// No Argument No return value
-void greet(void)
-{
-    printf("hello\n");
-}
-//Arguments, No return value
-void displaysum(int a, int b)
-{
-    printf("Sum = %d\n", a+b);
-}
-//No arguments with return value
-int getnumber(void)
-{
-    return 10;
-}
-//Arguments with return value
-int multiply(int a, int b)
-{
-    return a*b;
-}
 int main()
 {
-    int result;
-    greet();
-    displaysum(10, 20);
-    getnumber();
-    result = multiply(10, 20);
-    printf("%d\n", result);
+    int arr[5]={1, 2, 3, 4, 5};
+    int i, a, count = 0, isPrime, n;
+    for (i = 0; i < 5; i++)
+    {
+        if (arr[i] < 2)
+        {
+            continue;
+        }
+        n = 1;
+        for (a = 2; a < arr[i]; a++)
+        {
+            if (arr[i] % a == 0)
+            {
+                n = 0;
+                break;
+            }
+        }
+        if (n)
+        {
+        count++;
+        }
+    }
+    printf("The number of prime numbers = %d", count);
     return 0;
-}
+}   

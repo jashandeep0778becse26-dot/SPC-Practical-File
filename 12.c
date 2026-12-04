@@ -1,33 +1,36 @@
+//selection sort
 #include <stdio.h>
-void grade(int x1, int x2, int x3, int x4, int x5)
+int main() 
 {
-    int per;
-    per=(x1+x2+x3+x4+x5)/5;
-    if(per>90)
+    int arr[5] = {64, 25, 12, 22, 11};
+    int n, size, j, temporary, small, i;
+    size=5;
+
+    printf("Enter the array : \n");
+    for(i=0; i<n; i++)
     {
-        printf("Grade is A");
+        scanf("%d", &arr[i]);
     }
-    else if(per>80)
+    
+    for ( i = 0; i < size - 1; i++) 
     {
-        printf("Grade is B");
+        small = i;
+        for (j=i + 1; j < size; j++) 
+        {
+            if (arr[j] < arr[small])
+            {
+                small = j;
+            }
+        }
+
+        temporary = arr[i];
+        arr[i] = arr[small];
+        arr[small] = temporary;
     }
-    else if(per>60)
+
+    for (i = 0; i < size; i++)
     {
-        printf("Grade is C");
+        printf("%d ", arr[i]);
     }
-    else if(per>40)
-    {
-        printf("grade is D");
-    }
-    else if(per<=40)
-    {
-        printf("Grade is FAIL");
-    }
-}
-int main()
-{
-    int n1, n2, n3, n4, n5;
-    printf("Enter the Marks of student : ");
-    scanf("%d %d %d %d %d", &n1, &n2, &n3, &n4, &n5);
-    grade(n1, n2, n3, n4, n5);
+    return 0;
 }

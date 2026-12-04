@@ -1,19 +1,62 @@
+//multiplication
+
 #include <stdio.h>
 int main()
 {
-    int n, x, i;
-    printf("Enter the number : ");
-    scanf("%d", &x);
-    n=1;
-    /*for(i=1; i<=x; i++)
+    int n1, n2;
+
+    printf("Enter the order of matrix : ");
+    scanf("%d", &n1);
+
+    n2=n1;
+
+    int arr[n1][n2];
+    int brr[n1][n2];
+    int crr[n1][n2];
+
+    int i, j, k;
+
+    printf("Enter the elements of matrix 1 : ");
+    
+    for(i=0; i<n1; i++)
     {
-        n=n*i;
+        for(j=0; j<n2; j++)
+        {
+            scanf("%d", &arr[i][j]);
+        }
     }
-    */
-    for(i=x; i>=1; i--)
+
+    printf("Enter the elements of matrix 2 : ");
+    
+    for(i=0; i<n1; i++)
     {
-        n=n*i;
+        for(j=0; j<n2; j++)
+        {
+            scanf("%d", &brr[i][j]);
+        }
     }
-    printf("Factorial of number = %d", n);
+
+    for(i=0; i<n1; i++)
+    {
+        for(j=0; j<n2; j++)
+        {
+            crr[i][j] = 0;
+            for(k=0; k<n2; k++)
+            {
+                crr[i][j] = crr[i][j] + arr[i][k] * brr[k][j];
+            }
+        }
+    }
+
+    printf("multiplication of matrix : \n");
+    
+    for(i=0; i<n1; i++)
+    {
+        for(j=0; j<n2; j++)
+        {
+            printf("%d ", crr[i][j]);
+        }
+        printf("\n");
+    }
     return 0;
 }

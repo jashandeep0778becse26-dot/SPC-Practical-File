@@ -1,18 +1,24 @@
 #include <stdio.h>
-int main() 
+int main()
 {
-    int n, count;
-    printf("Enter an 8-bit value: ");
-    scanf("%d", &n);
-    count = 0;
-    count += (n & 1);
-    count += ((n >> 1) & 1);
-    count += ((n >> 2) & 1);
-    count += ((n >> 3) & 1);
-    count += ((n >> 4) & 1);
-    count += ((n >> 5) & 1);
-    count += ((n >> 6) & 1);
-    count += ((n >> 7) & 1);
-    printf("%d", count);
+    int arr[10], crr[20], i;
+    for(i=0; i<5; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
+    for(i=0; i<5; i++)
+    {
+        crr[i]=arr[i];
+    }
+    printf("Arr = ");
+    for(i=0; i<5;  i++)
+    {
+        printf("%d ", arr[i]);
+    }
+    printf("\nCrr = ");
+    for(i=0; i<5; i++)
+    {
+        printf("%d ", crr[i]);
+    }
     return 0;
 }

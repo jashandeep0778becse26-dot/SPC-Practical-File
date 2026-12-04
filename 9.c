@@ -1,19 +1,33 @@
+//bubble sort
 #include <stdio.h>
-void fact(int x)
-{
-    int i, n;
-    n=1;
-    for(i=1; i<=x; i++)
-    {
-        n=n*i;
-    }
-    printf("Factorial of number = %d", n);
-}
 int main()
 {
-    int n;
-    printf("Enter the number : ");
-    scanf("%d", &n);
-    fact(n);
+    int arr[5] = {17, 8, 9, 10, 1};
+    int i, b, c, a;
+    for (c = 0; c <5-1; c++)
+    {
+        for (i = 0; i < 5 - 1 - c; i++)
+        {
+            if (arr[i] > arr[i + 1])
+            {
+                a = arr[i];
+                arr[i] = arr[i + 1];
+                arr[i + 1] = a;
+            }
+        }
+        printf("\narray after sorting  %d time : ", c + 1);
+        for (b = 0; b < 5; b++)
+        {
+            printf("%d ", arr[b]);
+        }
+    }
+
+    printf("\nSorted array = ");
+    for (i = 0; i < 5; i++)
+    {
+        printf("%d ", arr[i]);
+    }
+    printf("\n");
+
     return 0;
 }
