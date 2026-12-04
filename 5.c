@@ -1,17 +1,12 @@
 #include <stdio.h>
-long long func(int x, int y);
-long long func(int x, int y)
-{
-    long long z;
-    z=x*y;
-    return z;
-}
 int main()
 {
     int a, b;
-    long long result;
-    scanf("%d %d", &a, &b);
-    result=func(a, b);
-    printf("%lld", result);
+    a=4;
+    b=3;
+    printf("%d\n", a & b);
+    printf("%d\n", a | b);
+    printf("%d\n", a ^ b);
+    printf("%d\n", ~b);
     return 0;
 }

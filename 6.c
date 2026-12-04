@@ -1,15 +1,9 @@
 #include <stdio.h>
-
-int add(int a,  int b)
-{
-    printf("%d\n", a+b);
-    return a+b;
-}
 int main()
 {
-    int result  = 0;
-    result = add(10, 2);
-    printf("%d\n", result);
-
+    int n;
+    n = 10;
+    printf("%d\n", ~n);
+    printf("%d\n", (~n) >> 1);
     return 0;
 }

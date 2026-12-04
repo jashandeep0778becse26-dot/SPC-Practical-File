@@ -1,16 +1,14 @@
 #include <stdio.h>
-int calculate(int x);
-int calculate(int x)
-{
-    int result;
-    result = 10*x;
-    return result;
-}
 int main()
 {
-    int n=5, a;
-    a=calculate(n);
-    printf("%d\noll", a);
-    printf("Hello\n");
+    int a, b;
+    printf("Enter first intgeer : ");
+    scanf("%d", &a);
+    printf("Enter second integer : ");
+    scanf("%d", &b);
+    a = a ^ b;
+    b = a ^ b;
+    a = a ^ b;
+    printf("a = %d b = %d", a, b);
     return 0;
 }

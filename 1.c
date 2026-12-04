@@ -1,15 +1,10 @@
 #include <stdio.h>
-int sum(int x, int y);          //Function Declaraton
-
-int sum(int x, int y)           //Function dfination
+int main() 
 {
-    int s=x+y;
-    return (s);
-}
-int main()
-{
-    int result;
-    result=sum(10, 20);             //Function call
-    printf("Sum = %d", result);
+    int x;
+    printf("Enter the number : ");
+    scanf("%d", &x);
+    x=x&(x-1);
+    printf("Output : %d", x);
     return 0;
 }
