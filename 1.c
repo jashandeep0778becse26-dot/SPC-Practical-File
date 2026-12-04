@@ -1,17 +1,15 @@
-//wether a person is eligible to vote
 #include <stdio.h>
+int sum(int x, int y);          //Function Declaraton
+
+int sum(int x, int y)           //Function dfination
+{
+    int s=x+y;
+    return (s);
+}
 int main()
 {
-    int age;
-    printf("Enter your age in years : ");
-    scanf("%d", &age);
-    if(age>=18)
-    {
-        printf("You are eligible to vote");
-    }
-    else
-    {
-        printf("You are not eligible to vote");
-    }
+    int result;
+    result=sum(10, 20);             //Function call
+    printf("Sum = %d", result);
     return 0;
 }

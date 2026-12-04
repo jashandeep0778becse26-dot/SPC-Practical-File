@@ -1,21 +1,31 @@
-//write a programme to check wether a number is prime or not
 #include <stdio.h>
+// No Argument No return value
+void greet(void)
+{
+    printf("hello\n");
+}
+//Arguments, No return value
+void displaysum(int a, int b)
+{
+    printf("Sum = %d\n", a+b);
+}
+//No arguments with return value
+int getnumber(void)
+{
+    return 10;
+}
+//Arguments with return value
+int multiply(int a, int b)
+{
+    return a*b;
+}
 int main()
 {
-    int n;
-    printf("Enter the number : ");
-    scanf("%d", &n);
-    if(n <= 1)
-    {
-        printf("Not a prime number");
-    }
-    else if(n==2 || n==3 || n==5 || n==11 || n==7 || n==13 || n==17 || n==19 || n==23 || n==31 || n==37)
-    {
-        printf("Prime number");
-    }
-    else
-    {
-        printf("Not a prime number");
-    }
+    int result;
+    greet();
+    displaysum(10, 20);
+    getnumber();
+    result = multiply(10, 20);
+    printf("%d\n", result);
     return 0;
 }

@@ -1,27 +1,18 @@
-//write a programme to check wether a person is greater than 18 and weight is less than 8-0or not
 #include <stdio.h>
+float func(float x, float y, float z);
+float func(float x, float y, float z)
+{
+    float avg;
+    avg=(x+y+z)/3;
+    return avg;
+}
+
 int main()
 {
-    int age;
-    float weight;
-    printf("ENter your age : ");
-    scanf("%d", &age);
-    printf("Enter your weight : ");
-    scanf("%f", &weight);
-    if (age>18)
-    {
-        if(80>weight)
-        {
-            printf("Person is Eligible to donate");
-        }
-        else
-        {
-            printf("Person is not eligible to donate");
-        }
-    }
-    else
-    {
-        printf("Person is not eligiblee to donate");
-    }
+    float a, b, c;
+    float result;
+    scanf("%f %f %f", &a, &b, &c);
+    result = func(a, b, c);
+    printf("Average = %.2f", result);
     return 0;
 }
