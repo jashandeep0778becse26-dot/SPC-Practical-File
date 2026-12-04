@@ -1,33 +1,12 @@
 #include <stdio.h>
 int main()
 {
-    int day;
-    printf("Enter  number between 1-7 : ");
-    scanf("%d", &day);
-    switch(day)
-    {
-        case 1:
-        printf("Monday");
-        break;
-        case 2:
-        printf("Tuesday");
-        break;
-        case 3:
-        printf("Wednesday");
-        break;
-        case 4:
-        printf("thursday");
-        break;
-        case 5:
-        printf("friday");
-        break;
-        case 6:
-        printf("saturday");
-        break;
-        case 7:
-        printf("Sunday");
-        default:
-        printf("INVALID");
-    }
+    float w1, w2, n1, n2, a;
+    printf("SUCESS\n");
+    scanf("%f %f", &w1, &n1);
+    printf("SUCESS\n");
+    scanf("%f %f", &w2, &n2);
+    a = (w1*n1 + w2*n2)/(n1+n2) ;
+    printf("%f", a);
     return 0;
 }

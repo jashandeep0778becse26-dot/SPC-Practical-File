@@ -1,37 +1,13 @@
 #include <stdio.h>
 int main()
 {
-    int a, b, result;
-    char i;
-    scanf("%d %d %c", &a, &b, &i);
-    switch(i)
-    {
-        case '+':
-        result = a+b;
-        printf("The sum of two numbers = %d", result);
-        break;
-        case '-':
-        result = a-b;
-        printf("The subtraction of two numbers = %d", result);
-        break;
-        case '*':
-        result = a*b;
-        printf("The multiplication of two numbers = %d", result);
-        break;
-        case '/':
-        if(b == 0)
-        {
-            printf("INVALID! division by 0 is not possible");
-        }
-        else
-        {
-            result = a/b;
-            printf("Division of two numbers = %d", result);
-        }
-        break;
-        default:
-        printf("Invalid! operator");
-        break;
-    }
+    float unit, rate, tax, fixed, result;
+    printf("Enter the number of electricity consumed : ");
+    scanf("%f",  &unit);
+    rate=8;
+    tax=5;
+    fixed=100;
+    result= (unit*rate) + fixed + (unit*rate*tax)/100;
+    printf("The final bill = %.2f", result);
     return 0;
 }
