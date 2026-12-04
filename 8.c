@@ -1,11 +1,14 @@
 #include <stdio.h>
 int main()
 {
-    float salary, allowance, deduction, finalsal;
-    scanf("%f", &salary);
-    allowance=(salary*20)/100;
-    deduction=(salary*10)/100;
-    finalsal=salary+allowance-deduction;
-    printf("Net salary : %.2f", finalsal);
+    int i, n;
+    i=1;
+    n=0;
+    while(i<=10)
+    {
+        n=n+i;
+        i=i+1;
+    }
+    printf("%d\n", n);
     return 0;
 }

@@ -1,17 +1,17 @@
 #include <stdio.h>
-int main() 
+int main()
 {
-    int a = 10;
-    printf("a = %d\n", a);
-    a += 5;
-    printf("a = %d\n", a);
-    a -= 3;
-    printf("a = %d\n", a);
-    a *= 2;
-    printf("a = %d\n", a);
-    a /= 4;
-    printf("a = %d\n", a);
-    a %= 5;
-    printf("a = %d\n", a);
+    long i, a, sum;
+    float avg;
+    sum=0;
+    for(i=1; i<=10; i++)
+    {
+        printf("Enter the number : ");
+        scanf("%ld", &a);
+        sum=sum+a;
+    }
+    avg = sum/10.00;
+    printf("Sum : %ld\n", sum);
+    printf("average : %.2f", avg);
     return 0;
 }

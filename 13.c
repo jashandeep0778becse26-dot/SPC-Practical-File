@@ -1,11 +1,12 @@
 #include <stdio.h>
 int main()
 {
-    int a=10, b=20;
-    printf("Addition : %d \n", a+b);
-    printf("Subtraction : %d \n", a-b);
-    printf("Multiplication : %d \n", a*b);
-    printf("Division : %d \n", a/b);
-    printf("Modulous : %d \n", a%b);
+    int num, i;
+    printf("Enter the number : ");
+    scanf("%d", &num);
+    for(i=1; i<=num; i++)
+    {
+        printf("Number is %d and its cube = %d\n", i, i*i*i);
+    }
     return 0;
 }
