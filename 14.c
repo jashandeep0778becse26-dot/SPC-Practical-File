@@ -1,12 +1,16 @@
 #include <stdio.h>
+#include <ctype.h>
 int main()
 {
-    int i, n;
-    printf("Input the number table to be calculated : ");
-    scanf("%d", &n);
-    for(i=0; i<=10; i++)
+    char a;
+    scanf(" %c", &a);
+    if(isupper(a))
     {
-        printf("%d * %d = %d\n", i, n, i*n);
+        printf("Valid");
+    }
+    else
+    {
+        printf("Invalid");
     }
     return 0;
 }

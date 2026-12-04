@@ -1,12 +1,17 @@
-#include <Stdio.h>
+//wether a person is eligible to vote
+#include <stdio.h>
 int main()
 {
-    int n;
-    n=10;
-    while(n>=1)
+    int age;
+    printf("Enter your age in years : ");
+    scanf("%d", &age);
+    if(age>=18)
     {
-        printf("%d\n", n);
-        n=n-1;
+        printf("You are eligible to vote");
+    }
+    else
+    {
+        printf("You are not eligible to vote");
     }
     return 0;
 }

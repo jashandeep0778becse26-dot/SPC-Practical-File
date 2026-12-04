@@ -1,18 +1,12 @@
 #include <stdio.h>
 int main()
 {
-    int n, i, sum, a;
-    sum = 0;
-    a=0;
-    printf("Enter the number of terms: ");
-    scanf("%d", &n);
-    for(i=1; i<=n; i++)
-    {    
-        printf("%d\n", a);
-        a=a*10+9;
-        printf("%d\n", a);
-        sum = sum + a;
+    double num1, num2, quo;
+    scanf("%lf %lf", &num1, &num2);
+    if(num2!=0)
+    {
+        quo = num1/num2;
+        printf("Quotient = %.2f", quo);
     }
-    printf("Sum of the series = %d", sum);
     return 0;
 }

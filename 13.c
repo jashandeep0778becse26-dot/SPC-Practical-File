@@ -1,12 +1,16 @@
 #include <stdio.h>
 int main()
 {
-    int num, i;
-    printf("Enter the number : ");
-    scanf("%d", &num);
-    for(i=1; i<=num; i++)
+    float percent;
+    int income;
+    scanf("%f %d", &percent, &income);
+    if(percent>=85 && income <= 300000)
     {
-        printf("Number is %d and its cube = %d\n", i, i*i*i);
+        printf("ELIGIBLE");
+    }
+    else
+    {
+        printf("NOT ELIGIBLE");
     }
     return 0;
 }

@@ -1,12 +1,19 @@
+//write a programme to check wether a person is greater than 18 and weight is less than 8-0or not
 #include <stdio.h>
 int main()
 {
-    int i=10;
-    do
+    int age, weight;
+    printf("ENter your age : ");
+    scanf("%d", &age);
+    printf("Enter your weight : ");
+    scanf("%d", &weight);
+    if (age>18 && 80>weight)
     {
-        printf("%d\n", i);
-        i=i-1;
+        printf("Person is Eligible to donate");
     }
-    while (i>0);
+    else
+    {
+        printf("Person is not eligiblee to donate");
+    }
     return 0;
 }

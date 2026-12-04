@@ -1,17 +1,16 @@
 #include <stdio.h>
 int main()
 {
-    long i, a, sum;
-    float avg;
-    sum=0;
-    for(i=1; i<=10; i++)
+    float h;
+    int permit;
+    scanf("%f %d", &h, &permit);
+    if(2.2>=h && permit == 1)
     {
-        printf("Enter the number : ");
-        scanf("%ld", &a);
-        sum=sum+a;
+        printf("ALLOWED");
     }
-    avg = sum/10.00;
-    printf("Sum : %ld\n", sum);
-    printf("average : %.2f", avg);
+    else
+    {
+        printf("DENIED");
+    }
     return 0;
 }

@@ -1,11 +1,17 @@
+//write a programme to check wether a number is multiple of 3 or not
 #include <stdio.h>
-
 int main()
 {
-    int n;
-    for (n=10; n >= 1; n=n-1)
+    int number;
+    printf("Enter the number : ");
+    scanf("%d", &number);
+    if(number % 3 == 0)
     {
-        printf("%d\n", n);
+        printf("Multiple of 3");
+    }
+    else
+    {
+        printf("Not a multiple of three");
     }
     return 0;
 }
